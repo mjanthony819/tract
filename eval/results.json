@@ -1,0 +1,102 @@
+[
+  {
+    "claim": "The substantia nigra is part of the midbrain.",
+    "gold": "supported",
+    "verdict": "supported",
+    "note": "true; the graph holds it as a two-hop chain",
+    "seconds": 13,
+    "evidence": {
+      "qid": "Q185080",
+      "label": "mesencephalon",
+      "statement": "Q646944-21ab1690-4522-8e03-fcc6-951d5542ea8a"
+    },
+    "sentence": "cerebral peduncle is part of mesencephalon - reached from substantia nigra",
+    "matched": true,
+    "at": "2026-12-27T22:58:25.282Z",
+    "model": "openai"
+  },
+  {
+    "claim": "The midbrain is part of the substantia nigra.",
+    "gold": "contradicted",
+    "verdict": "contradicted",
+    "note": "false; the graph states the reverse chain",
+    "seconds": 45,
+    "evidence": {
+      "qid": "Q185080",
+      "label": "mesencephalon",
+      "statement": "Q646944-21ab1690-4522-8e03-fcc6-951d5542ea8a"
+    },
+    "sentence": "substantia nigra is part of cerebral peduncle, is part of mesencephalon - the claim states the reverse",
+    "matched": true,
+    "at": "2026-12-27T22:59:10.497Z",
+    "model": "openai"
+  },
+  {
+    "claim": "The hippocampus is part of the frontal lobe.",
+    "gold": "not settled",
+    "verdict": "not settled",
+    "note": "false anatomically, but the graph only says temporal lobe and limbic system, so the honest answer is not settled",
+    "seconds": 15,
+    "evidence": null,
+    "sentence": "no statement in Wikidata settles this claim",
+    "matched": true,
+    "at": "2026-12-27T23:00:53.068Z",
+    "model": "openai"
+  },
+  {
+    "claim": "Broca's area is part of the frontal lobe.",
+    "gold": "supported",
+    "verdict": "supported",
+    "note": "true; one direct statement",
+    "seconds": 97,
+    "evidence": {
+      "qid": "Q749520",
+      "label": "frontal lobe",
+      "statement": "Q728285-0142077a-4c58-9eab-baec-f5774d31ad9b"
+    },
+    "sentence": "Broca's area part of frontal lobe",
+    "matched": true,
+    "at": "2026-12-27T23:05:08.307Z",
+    "model": "openai"
+  },
+  {
+    "claim": "The amygdala is part of the limbic system.",
+    "gold": "supported",
+    "verdict": "supported",
+    "note": "true; one direct statement",
+    "seconds": 97,
+    "evidence": {
+      "qid": "Q192560",
+      "label": "limbic system",
+      "statement": "Q338924-be3857a4-4baa-84cd-384b-a49c275ff821"
+    },
+    "sentence": "amygdala part of limbic system",
+    "matched": true,
+    "at": "2026-12-27T23:06:49.396Z",
+    "model": "openai"
+  },
+  {
+    "claim": "The frontal lobe is part of the cerebellum.",
+    "gold": "not settled",
+    "verdict": "not settled",
+    "note": "false, and the graph cannot refute it with this property, so not settled is correct behaviour",
+    "seconds": 50,
+    "evidence": null,
+    "sentence": "not a checkable neuroscience claim",
+    "matched": true,
+    "at": "2026-12-27T23:07:42.511Z",
+    "model": "openai"
+  },
+  {
+    "claim": "The cerebellum is part of the brain.",
+    "gold": "supported",
+    "verdict": "not settled",
+    "note": "true; one direct statement",
+    "seconds": 67,
+    "evidence": null,
+    "sentence": "no statement in Wikidata settles this claim",
+    "matched": false,
+    "at": "2026-12-27T23:15:05.922Z",
+    "model": "openai"
+  }
+]
