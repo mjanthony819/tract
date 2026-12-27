@@ -1,0 +1,751 @@
+[
+  {
+    "claim": "The hippocampus is part of the frontal lobe.",
+    "verdict": "not settled",
+    "sentence": null,
+    "reason": "no statement in Wikidata settles this claim",
+    "subject": {
+      "qid": "Q48360",
+      "label": "hippocampus",
+      "description": "brain region that is part of the limbic system",
+      "title": "Hippocampus",
+      "score": 3
+    },
+    "object": {
+      "qid": "Q749520",
+      "label": "frontal lobe",
+      "description": "part of the brain that, because of how large it is, it's responsible for many functions, such as motor control, executive functions, language production, emotional regulation, working memory, and personality",
+      "title": "Frontal lobe",
+      "score": 3
+    },
+    "property": null,
+    "values": [],
+    "evidence": null,
+    "chain": [
+      {
+        "qid": "Q192560",
+        "label": "limbic system"
+      },
+      {
+        "qid": "Q1073",
+        "label": "brain"
+      },
+      {
+        "qid": "Q47273",
+        "label": "central nervous system"
+      },
+      {
+        "qid": "Q9404",
+        "label": "nervous system"
+      }
+    ],
+    "path": [],
+    "trace": [
+      {
+        "kind": "plan",
+        "message": "reading the claim",
+        "at": "2026-12-27T22:05:23.515Z"
+      },
+      {
+        "kind": "plan",
+        "message": "claim: hippocampus - part of - frontal lobe",
+        "plan": {
+          "ok": true,
+          "subject": "hippocampus",
+          "relation": "part of",
+          "object": "frontal lobe"
+        },
+        "at": "2026-12-27T22:05:23.814Z"
+      },
+      {
+        "kind": "resolve",
+        "message": "looking up \"hippocampus\" and \"frontal lobe\"",
+        "at": "2026-12-27T22:05:23.814Z"
+      },
+      {
+        "kind": "resolve",
+        "message": "subject = hippocampus (Q48360), object = frontal lobe (Q749520)",
+        "candidates": {
+          "subject": [
+            {
+              "qid": "Q48360",
+              "label": "hippocampus",
+              "description": "brain region that is part of the limbic system",
+              "title": "Hippocampus",
+              "score": 3
+            },
+            {
+              "qid": "Q74363",
+              "label": "Hippocampus",
+              "description": "genus of fishes",
+              "title": "Seahorse",
+              "score": 3
+            },
+            {
+              "qid": "Q816795",
+              "label": "hippocamp",
+              "description": "mythological creature in Phoenician and Greek mythology",
+              "title": "Hippocampus (mythology)",
+              "score": 3
+            },
+            {
+              "qid": "Q343705",
+              "label": "Hippocampus",
+              "description": "Wikimedia disambiguation page",
+              "title": "Hippocampus (disambiguation)",
+              "score": 3
+            },
+            {
+              "qid": "Q716470",
+              "label": "Hippocampus kuda",
+              "description": "species of fish",
+              "title": "Hippocampus kuda",
+              "score": 3
+            },
+            {
+              "qid": "Q132985",
+              "label": "Slender seahorse",
+              "description": "species of fish",
+              "score": 0
+            },
+            {
+              "qid": "Q545787",
+              "label": "dentate gyrus",
+              "description": "part of a brain region known as the hippocampus which is part of the hippocampal formation",
+              "title": "Dentate gyrus",
+              "score": 3
+            },
+            {
+              "qid": "Q1230047",
+              "label": "fornix of the brain",
+              "description": "a part of limbic syst",
+              "title": "Fornix (neuroanatomy)",
+              "score": 3
+            }
+          ],
+          "object": [
+            {
+              "qid": "Q207684",
+              "label": "lobotomy",
+              "description": "discontinued neurosurgical operation",
+              "title": "Lobotomy",
+              "score": 3
+            },
+            {
+              "qid": "Q749520",
+              "label": "frontal lobe",
+              "description": "part of the brain that, because of how large it is, it's responsible for many functions, such as motor control, executive functions, language production, emotional regulation, working memory, and personality",
+              "title": "Frontal lobe",
+              "score": 3
+            },
+            {
+              "qid": "Q3204645",
+              "label": "frontal lobe epilepsy",
+              "description": "common form of epilepsy that may appear to be related to a psychiatric problem or a sleep disorder",
+              "title": "Frontal lobe epilepsy",
+              "score": 3
+            },
+            {
+              "qid": "Q786468",
+              "label": "frontal lobe disorder",
+              "description": "disorder",
+              "title": "Frontal lobe disorder",
+              "score": 3
+            },
+            {
+              "qid": "Q5505909",
+              "label": "frontal lobe injury",
+              "description": "type of brain injury",
+              "title": "Frontal lobe injury",
+              "score": 3
+            },
+            {
+              "qid": "Q11397861",
+              "label": "Frontal lobe-like syndrome",
+              "description": "",
+              "score": 0
+            },
+            {
+              "qid": "Q2724242",
+              "label": "cerebral lobe",
+              "description": "part of the cerebral cortex",
+              "title": "Lobes of the brain",
+              "score": 3
+            }
+          ]
+        },
+        "pick": {
+          "subject": {
+            "qid": "Q48360",
+            "label": "hippocampus",
+            "description": "brain region that is part of the limbic system",
+            "title": "Hippocampus",
+            "score": 3
+          },
+          "object": {
+            "qid": "Q749520",
+            "label": "frontal lobe",
+            "description": "part of the brain that, because of how large it is, it's responsible for many functions, such as motor control, executive functions, language production, emotional regulation, working memory, and personality",
+            "title": "Frontal lobe",
+            "score": 3
+          },
+          "reason": "hippocampus is brain region; frontal lobe is brain part"
+        },
+        "at": "2026-12-27T22:06:03.724Z"
+      },
+      {
+        "kind": "relation",
+        "message": "testing \"hippocampus part of frontal lobe\"",
+        "property": {
+          "id": "P361",
+          "label": "part of",
+          "ask": "is it part of",
+          "reason": "part of relationship"
+        },
+        "at": "2026-12-27T22:06:04.196Z"
+      },
+      {
+        "kind": "query",
+        "message": "2 statement(s) for part of",
+        "sparql": "wd:Q48360 p:P361 ?stmt . ?stmt ps:P361 ?value",
+        "values": [
+          {
+            "qid": "Q744385",
+            "label": "temporal lobe",
+            "statement": "q48360-18b741b7-486d-2ae5-b956-631e448aa546"
+          },
+          {
+            "qid": "Q192560",
+            "label": "limbic system",
+            "statement": "Q48360-F543905E-4EB0-45AF-BAD9-64CF9F22E93D"
+          }
+        ],
+        "at": "2026-12-27T22:06:04.342Z"
+      },
+      {
+        "kind": "retry",
+        "message": "no statement settles it under \"part of\", trying another relation",
+        "at": "2026-12-27T22:06:05.626Z"
+      },
+      {
+        "kind": "relation",
+        "message": "testing \"hippocampus location frontal lobe\"",
+        "property": {
+          "id": "P276",
+          "label": "location",
+          "ask": "is it located in",
+          "reason": "location of brain region"
+        },
+        "at": "2026-12-27T22:06:46.769Z"
+      },
+      {
+        "kind": "query",
+        "message": "no statement for location",
+        "sparql": "wd:Q48360 p:P276 ?stmt . ?stmt ps:P276 ?value",
+        "values": [],
+        "at": "2026-12-27T22:06:46.915Z"
+      },
+      {
+        "kind": "retry",
+        "message": "no statement settles it under \"location\"",
+        "at": "2026-12-27T22:06:46.915Z"
+      }
+    ],
+    "seconds": 84,
+    "recorded_at": "28 Dec 2026, 3:36:47 am IST",
+    "model": "openai",
+    "endpoint": "https://text.pollinations.ai/openai"
+  },
+  {
+    "claim": "The midbrain is part of the substantia nigra.",
+    "verdict": "contradicted",
+    "sentence": "substantia nigra is part of cerebral peduncle, is part of mesencephalon - the claim states the reverse",
+    "reason": null,
+    "subject": {
+      "qid": "Q185080",
+      "label": "mesencephalon",
+      "description": "Brainstem structure that functions as a relay system, transmitting information necessary for vision and hearing. It also plays an important role in motor movement, pain, and the sleep/wake cycle",
+      "title": "Midbrain",
+      "score": 3
+    },
+    "object": {
+      "qid": "Q753278",
+      "label": "substantia nigra",
+      "description": "neuroanatomical structure",
+      "title": "Substantia nigra",
+      "score": 3
+    },
+    "property": {
+      "id": "P361",
+      "label": "part of"
+    },
+    "values": [
+      {
+        "qid": "Q646944",
+        "label": "cerebral peduncle",
+        "statement": "Q753278-9b12b965-47bd-8828-c802-de645cc94eb3"
+      },
+      {
+        "qid": "Q185080",
+        "label": "mesencephalon",
+        "statement": "Q646944-21ab1690-4522-8e03-fcc6-951d5542ea8a"
+      }
+    ],
+    "evidence": {
+      "qid": "Q185080",
+      "label": "mesencephalon",
+      "statement": "Q646944-21ab1690-4522-8e03-fcc6-951d5542ea8a"
+    },
+    "chain": [
+      {
+        "qid": "Q646944",
+        "label": "cerebral peduncle"
+      },
+      {
+        "qid": "Q185080",
+        "label": "mesencephalon"
+      },
+      {
+        "qid": "Q1073",
+        "label": "brain"
+      },
+      {
+        "qid": "Q47273",
+        "label": "central nervous system"
+      }
+    ],
+    "path": [
+      {
+        "qid": "Q753278",
+        "label": "substantia nigra"
+      },
+      {
+        "qid": "Q646944",
+        "label": "cerebral peduncle"
+      },
+      {
+        "qid": "Q185080",
+        "label": "mesencephalon"
+      }
+    ],
+    "trace": [
+      {
+        "kind": "plan",
+        "message": "reading the claim",
+        "at": "2026-12-27T22:15:40.828Z"
+      },
+      {
+        "kind": "plan",
+        "message": "claim: midbrain - part of - substantia nigra",
+        "plan": {
+          "ok": true,
+          "subject": "midbrain",
+          "relation": "part of",
+          "object": "substantia nigra"
+        },
+        "at": "2026-12-27T22:15:41.203Z"
+      },
+      {
+        "kind": "resolve",
+        "message": "looking up \"midbrain\" and \"substantia nigra\"",
+        "at": "2026-12-27T22:15:41.203Z"
+      },
+      {
+        "kind": "resolve",
+        "message": "subject = mesencephalon (Q185080), object = substantia nigra (Q753278)",
+        "candidates": {
+          "subject": [
+            {
+              "qid": "Q182228",
+              "label": "brain stem",
+              "description": "posterior part of the brain, adjoining and structurally continuous",
+              "title": "Brainstem",
+              "score": 3
+            },
+            {
+              "qid": "Q185080",
+              "label": "mesencephalon",
+              "description": "Brainstem structure that functions as a relay system, transmitting information necessary for vision and hearing. It also plays an important role in motor movement, pain, and the sleep/wake cycle",
+              "title": "Midbrain",
+              "score": 3
+            },
+            {
+              "qid": "Q6841128",
+              "label": "midbrain tegmentum",
+              "description": "part of the midbrain",
+              "title": "Midbrain tegmentum",
+              "score": 3
+            },
+            {
+              "qid": "Q30593377",
+              "label": "Isthmic Organizer",
+              "description": "",
+              "title": "Isthmic organizer",
+              "score": 3
+            },
+            {
+              "qid": "Q60748030",
+              "label": "Midbrain activation",
+              "description": "pseudoscientific method claiming to improve memory and concentration",
+              "title": "Midbrain activation",
+              "score": 3
+            },
+            {
+              "qid": "Q623016",
+              "label": "cerebral aqueduct",
+              "description": "conduit for CSF to the brain",
+              "score": 1
+            },
+            {
+              "qid": "Q1073",
+              "label": "brain",
+              "description": "organ that serves as the center of the nervous system in all vertebrate and most invertebrate animals",
+              "title": "Brain",
+              "score": 3
+            },
+            {
+              "qid": "Q1297985",
+              "label": "brain herniation",
+              "description": "disease",
+              "title": "Brain herniation",
+              "score": 3
+            }
+          ],
+          "object": [
+            {
+              "qid": "Q753278",
+              "label": "substantia nigra",
+              "description": "neuroanatomical structure",
+              "title": "Substantia nigra",
+              "score": 3
+            },
+            {
+              "qid": "Q464210",
+              "label": "basal ganglia",
+              "description": "subcortical nuclei, of varied origin, in the brains of vertebrates",
+              "title": "Basal ganglia",
+              "score": 3
+            },
+            {
+              "qid": "Q4318555",
+              "label": "nigrostriatal pathway",
+              "description": "bilateral dopaminergic pathway in the brain that connects the substantia nigra pars compacta in the midbrain with the dorsal striatum in the forebrain",
+              "title": "Nigrostriatal pathway",
+              "score": 3
+            },
+            {
+              "qid": "Q7139918",
+              "label": "pars reticulata",
+              "description": "portion of the substantia nigra",
+              "title": "Pars reticulata",
+              "score": 3
+            },
+            {
+              "qid": "Q3366041",
+              "label": "pars compacta",
+              "description": "dopamine-releasing portion of the substantia nigra",
+              "title": "Pars compacta",
+              "score": 3
+            },
+            {
+              "qid": "Q14914352",
+              "label": "substantia nigra development",
+              "description": "The progression of the substantia nigra over time from its initial formation until its mature state. The substantia nigra is the layer of gray substance that separates the posterior parts of the cerebral peduncles (tegmentum mesencephali) from the an",
+              "score": 1
+            }
+          ]
+        },
+        "pick": {
+          "subject": {
+            "qid": "Q185080",
+            "label": "mesencephalon",
+            "description": "Brainstem structure that functions as a relay system, transmitting information necessary for vision and hearing. It also plays an important role in motor movement, pain, and the sleep/wake cycle",
+            "title": "Midbrain",
+            "score": 3
+          },
+          "object": {
+            "qid": "Q753278",
+            "label": "substantia nigra",
+            "description": "neuroanatomical structure",
+            "title": "Substantia nigra",
+            "score": 3
+          },
+          "reason": "midbrain=mesencephalon, substantia nigra=neuroanatomical structure"
+        },
+        "at": "2026-12-27T22:15:49.078Z"
+      },
+      {
+        "kind": "relation",
+        "message": "testing \"mesencephalon part of substantia nigra\"",
+        "property": {
+          "id": "P361",
+          "label": "part of",
+          "ask": "is it part of",
+          "reason": "part of relationship"
+        },
+        "at": "2026-12-27T22:15:49.349Z"
+      },
+      {
+        "kind": "query",
+        "message": "2 statement(s) for part of",
+        "sparql": "wd:Q185080 p:P361 ?stmt . ?stmt ps:P361 ?value",
+        "values": [
+          {
+            "qid": "Q1073",
+            "label": "brain",
+            "statement": "Q185080-36d81f9b-4315-4057-7426-ecd53089abac"
+          },
+          {
+            "qid": "Q182228",
+            "label": "brain stem",
+            "statement": "Q185080-1845dea9-4a12-2d0a-29ab-1edfe18d5058"
+          }
+        ],
+        "at": "2026-12-27T22:15:49.481Z"
+      },
+      {
+        "kind": "verify",
+        "message": "the statements run the other way: substantia nigra is part of mesencephalon",
+        "statement": {
+          "qid": "Q185080",
+          "label": "mesencephalon",
+          "statement": "Q646944-21ab1690-4522-8e03-fcc6-951d5542ea8a"
+        },
+        "at": "2026-12-27T22:15:49.669Z"
+      }
+    ],
+    "seconds": 9,
+    "recorded_at": "28 Dec 2026, 3:45:50 am IST",
+    "model": "openai",
+    "endpoint": "https://text.pollinations.ai/openai"
+  },
+  {
+    "claim": "The substantia nigra is part of the midbrain.",
+    "verdict": "supported",
+    "sentence": "cerebral peduncle is part of mesencephalon - reached from substantia nigra",
+    "reason": null,
+    "subject": {
+      "qid": "Q753278",
+      "label": "substantia nigra",
+      "description": "neuroanatomical structure",
+      "score": 1
+    },
+    "object": {
+      "qid": "Q185080",
+      "label": "mesencephalon",
+      "description": "Brainstem structure that functions as a relay system, transmitting information necessary for vision and hearing. It also plays an important role in motor movement, pain, and the sleep/wake cycle",
+      "score": 1
+    },
+    "property": {
+      "id": "P361",
+      "label": "part of"
+    },
+    "values": [
+      {
+        "qid": "Q646944",
+        "label": "cerebral peduncle",
+        "statement": "Q753278-9b12b965-47bd-8828-c802-de645cc94eb3"
+      }
+    ],
+    "evidence": {
+      "qid": "Q185080",
+      "label": "mesencephalon",
+      "statement": "Q646944-21ab1690-4522-8e03-fcc6-951d5542ea8a"
+    },
+    "chain": [
+      {
+        "qid": "Q646944",
+        "label": "cerebral peduncle"
+      },
+      {
+        "qid": "Q185080",
+        "label": "mesencephalon"
+      },
+      {
+        "qid": "Q1073",
+        "label": "brain"
+      },
+      {
+        "qid": "Q47273",
+        "label": "central nervous system"
+      }
+    ],
+    "path": [
+      {
+        "from": "Q753278",
+        "value": {
+          "qid": "Q646944",
+          "label": "cerebral peduncle",
+          "statement": "Q753278-9b12b965-47bd-8828-c802-de645cc94eb3"
+        }
+      },
+      {
+        "from": "Q646944",
+        "value": {
+          "qid": "Q185080",
+          "label": "mesencephalon",
+          "statement": "Q646944-21ab1690-4522-8e03-fcc6-951d5542ea8a"
+        }
+      }
+    ],
+    "trace": [
+      {
+        "kind": "plan",
+        "message": "reading the claim",
+        "at": "2026-12-27T22:11:19.366Z"
+      },
+      {
+        "kind": "plan",
+        "message": "claim: substantia nigra - part of - midbrain",
+        "plan": {
+          "ok": true,
+          "subject": "substantia nigra",
+          "relation": "part of",
+          "object": "midbrain"
+        },
+        "at": "2026-12-27T22:11:19.892Z"
+      },
+      {
+        "kind": "resolve",
+        "message": "looking up \"substantia nigra\" and \"midbrain\"",
+        "at": "2026-12-27T22:11:19.892Z"
+      },
+      {
+        "kind": "resolve",
+        "message": "subject = substantia nigra (Q753278), object = mesencephalon (Q185080)",
+        "candidates": {
+          "subject": [
+            {
+              "qid": "Q753278",
+              "label": "substantia nigra",
+              "description": "neuroanatomical structure",
+              "score": 1
+            },
+            {
+              "qid": "Q14914352",
+              "label": "substantia nigra development",
+              "description": "The progression of the substantia nigra over time from its initial formation until its mature state. The substantia nigra is the layer of gray substance that separates the posterior parts of the cerebral peduncles (tegmentum mesencephali) from the an",
+              "score": 1
+            },
+            {
+              "qid": "Q3366041",
+              "label": "pars compacta",
+              "description": "dopamine-releasing portion of the substantia nigra",
+              "score": 0
+            },
+            {
+              "qid": "Q7139918",
+              "label": "pars reticulata",
+              "description": "portion of the substantia nigra",
+              "score": 0
+            },
+            {
+              "qid": "Q28365463",
+              "label": "Q28365463",
+              "description": "",
+              "score": 0
+            },
+            {
+              "qid": "Q33785923",
+              "label": "Q33785923",
+              "description": "",
+              "score": 0
+            }
+          ],
+          "object": [
+            {
+              "qid": "Q185080",
+              "label": "mesencephalon",
+              "description": "Brainstem structure that functions as a relay system, transmitting information necessary for vision and hearing. It also plays an important role in motor movement, pain, and the sleep/wake cycle",
+              "score": 1
+            },
+            {
+              "qid": "Q623016",
+              "label": "cerebral aqueduct",
+              "description": "conduit for CSF to the brain",
+              "score": 1
+            },
+            {
+              "qid": "Q4465020",
+              "label": "midbrain tectum",
+              "description": "structure in the midbrain of chordate animals",
+              "score": 1
+            },
+            {
+              "qid": "Q6841128",
+              "label": "midbrain tegmentum",
+              "description": "part of the midbrain",
+              "score": 1
+            },
+            {
+              "qid": "Q14859940",
+              "label": "midbrain development",
+              "description": "The process whose specific outcome is the progression of the midbrain over time, from its formation to the mature structure. The midbrain is the middle division of the three primary divisions of the developing chordate brain or the corresponding part",
+              "score": 1
+            },
+            {
+              "qid": "Q17118003",
+              "label": "midbrain reticular formation",
+              "description": "structure in the midbrain",
+              "score": 1
+            }
+          ]
+        },
+        "pick": {
+          "subject": {
+            "qid": "Q753278",
+            "label": "substantia nigra",
+            "description": "neuroanatomical structure",
+            "score": 1
+          },
+          "object": {
+            "qid": "Q185080",
+            "label": "mesencephalon",
+            "description": "Brainstem structure that functions as a relay system, transmitting information necessary for vision and hearing. It also plays an important role in motor movement, pain, and the sleep/wake cycle",
+            "score": 1
+          },
+          "reason": "neuroanatomical structure and brainstem region"
+        },
+        "at": "2026-12-27T22:11:43.615Z"
+      },
+      {
+        "kind": "relation",
+        "message": "testing \"substantia nigra part of mesencephalon\"",
+        "property": {
+          "id": "P361",
+          "label": "part of",
+          "ask": "is it part of",
+          "reason": "part of mesencephalon"
+        },
+        "at": "2026-12-27T22:11:43.860Z"
+      },
+      {
+        "kind": "query",
+        "message": "1 statement(s) for part of",
+        "sparql": "wd:Q753278 p:P361 ?stmt . ?stmt ps:P361 ?value",
+        "values": [
+          {
+            "qid": "Q646944",
+            "label": "cerebral peduncle",
+            "statement": "Q753278-9b12b965-47bd-8828-c802-de645cc94eb3"
+          }
+        ],
+        "at": "2026-12-27T22:11:43.994Z"
+      },
+      {
+        "kind": "verify",
+        "message": "substantia nigra reaches mesencephalon through 2 statement(s)",
+        "statement": {
+          "qid": "Q185080",
+          "label": "mesencephalon",
+          "statement": "Q646944-21ab1690-4522-8e03-fcc6-951d5542ea8a"
+        },
+        "at": "2026-12-27T22:11:44.436Z"
+      }
+    ],
+    "seconds": 26,
+    "recorded_at": "28 Dec 2026, 3:41:44 am IST",
+    "model": "openai",
+    "endpoint": "https://text.pollinations.ai/openai"
+  }
+]
