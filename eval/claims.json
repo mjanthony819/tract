@@ -1,0 +1,9 @@
+[
+  {"claim": "The substantia nigra is part of the midbrain.", "gold": "supported", "note": "true; the graph holds it as a two-hop chain"},
+  {"claim": "The midbrain is part of the substantia nigra.", "gold": "contradicted", "note": "false; the graph states the reverse chain"},
+  {"claim": "Broca's area is part of the frontal lobe.", "gold": "supported", "note": "true; one direct statement"},
+  {"claim": "The hippocampus is part of the frontal lobe.", "gold": "not settled", "note": "false anatomically, but the graph only says temporal lobe and limbic system, so the honest answer is not settled"},
+  {"claim": "The amygdala is part of the limbic system.", "gold": "supported", "note": "true; one direct statement"},
+  {"claim": "The frontal lobe is part of the cerebellum.", "gold": "not settled", "note": "false, and the graph cannot refute it with this property, so not settled is correct behaviour"},
+  {"claim": "The cerebellum is part of the brain.", "gold": "supported", "note": "true; one direct statement"}
+]
