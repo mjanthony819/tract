@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tract - trace a claim about the brain back to the statement it stands on</title>
+<meta name="description" content="An agent that tests a claim about the brain against Wikidata, and shows the exact statements that decide it - or refuses.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26c6-2 8-8 8-14M14 12c3 0 5 2 5 5s-2 5-5 5M19 17c3 0 5-2 5-5s-2-5-5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <div>
+      <h1>Tract</h1>
+      <p class="tagline">Trace a claim about the brain back to the statement it stands on.</p>
+    </div>
+  </div>
+  <div class="source" id="source-badge" hidden></div>
+</header>
+
+<main>
+  <section class="input-row">
+    <label class="sr-only" for="claim">A claim about the brain</label>
+    <textarea id="claim" rows="2" spellcheck="false" placeholder="Paste a claim about the brain, e.g. The hippocampus is part of the frontal lobe."></textarea>
+    <div class="controls">
+      <button id="run" class="primary">Check the claim</button>
+      <select id="run-picker" aria-label="Recorded runs"></select>
+      <button id="settings-toggle" class="ghost" title="Model settings">Model</button>
+    </div>
+  </section>
+
+  <section id="settings" class="settings" hidden>
+    <p class="hint">Live mode runs the same loop on any OpenAI-compatible endpoint. The default is a keyless public endpoint with a bursty free limit; a key makes it reliable. Nothing leaves your browser except the calls to the endpoint you name.</p>
+    <div class="fields">
+      <label>Endpoint<input id="s-endpoint" type="text" placeholder="https://text.pollinations.ai/openai"></label>
+      <label>Model<input id="s-model" type="text" placeholder="openai"></label>
+      <label>Key (optional)<input id="s-key" type="password" placeholder="sk-..."></label>
+    </div>
+    <div class="fields"><button id="s-save" class="primary small">Save</button><span id="s-status" class="hint"></span></div>
+  </section>
+
+  <section class="verdict-row">
+    <article id="verdict-card" class="card verdict" data-verdict="idle">
+      <div class="verdict-head">
+        <span id="verdict-label" class="verdict-label">Waiting for a claim</span>
+        <span id="verdict-time" class="verdict-time"></span>
+      </div>
+      <p id="verdict-claim" class="claim-text"></p>
+      <p id="verdict-sentence" class="sentence"></p>
+      <div id="verdict-evidence" class="evidence"></div>
+    </article>
+
+    <article class="card path-card">
+      <h2>Where the claim sits</h2>
+      <div id="path" class="path"><p class="empty">The path appears here once the agent has resolved both entities.</p></div>
+    </article>
+  </section>
+
+  <section class="card trace-card">
+    <h2>What the agent did</h2>
+    <ol id="trace" class="trace"><li class="empty">No run yet.</li></ol>
+  </section>
+
+  <section class="card statements-card">
+    <h2>Statements returned</h2>
+    <table id="statements" class="statements"><thead><tr><th>Value</th><th>Property</th><th>Statement</th></tr></thead><tbody><tr><td colspan="3" class="empty">Nothing yet.</td></tr></tbody></table>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><strong>What this is not.</strong> Wikidata is not a primary source: a missing statement means <em>not settled</em>, never <em>false</em>. The agent reads English labels only, checks one relation at a time, and gives up rather than guessing.</p>
+  <p class="fine">Built for NeuroQuest 2026. AI assistance is disclosed in the README: the code was written with AI coding agents, and the product is itself an agent - the model plans, the code verifies.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
